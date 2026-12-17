@@ -1,3 +1,5 @@
+> **Deprecated.** Use `KeyboardEvent.key`: `keyCode` is deprecated.
+
 [![](https://img.shields.io/npm/v/@19h47/keycode)](https://www.npmjs.com/package/@19h47/keycode)
 [![](https://img.shields.io/npm/dm/@19h47/keycode)](https://www.npmjs.com/package/@19h47/keycode)
 [![Ask DeepWiki](https://deepwiki.com/badge.svg)](https://deepwiki.com/19h47/19h47-keycode)
